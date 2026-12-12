@@ -1,0 +1,30 @@
+### Hi, I'm Ahad 👋
+
+I build AI-agent workflows with Claude Code, and I use them to run my own freelance work: finding clients, outreach, delivery, purchasing and admin. I don't have an engineering background. I learn by building, breaking things on real tasks, and writing down every fix.
+
+**🔭 Open to AI automation / AI operations roles,** where the job is turning a messy manual process into a reliable agent workflow with a human in the loop.
+
+---
+
+#### 🧰 [astack](https://github.com/ahadbhuyan/astack): Claude Code skills for a one-person business
+
+The agent does the searching, scoring, drafting and checking. You press every button that matters: Send, Share, Buy.
+
+| Skill | What it does |
+|---|---|
+| **find-leads** | Searches YouTube for creators worth pitching and scores them 0-100 with the evidence. 1,427 channels → 100 leads on the free API tier. |
+| **cold-email** | Honest outreach from your own Gmail: published contacts only, a legal footer, compose links, and follow-ups. The human presses Send. |
+| **drive-share** | Uploads deliveries to Google Drive through your own browser, then checks every link the way a stranger would see it. |
+| **buy** | A shopping agent that never pays: compares shops, flags fake ones, and adds only your pick to the cart. |
+
+69 offline tests · MIT · [the rules every skill follows](https://github.com/ahadbhuyan/astack/blob/main/ETHOS.md) · [what broke along the way](https://github.com/ahadbhuyan/astack/tree/main/docs)
+
+---
+
+#### How I work
+- **The human presses the button.** Agents prepare; people commit.
+- **Scripts do the work, written procedures hold the knowledge.** Every fix goes into the procedure, so it doesn't break the same way twice.
+- **Decide how you'll judge it before you start.** A number and a date, then the test.
+
+#### Contact
+[LinkedIn](https://www.linkedin.com/in/ahadbhuyan/), or open an issue on [astack](https://github.com/ahadbhuyan/astack/issues).
