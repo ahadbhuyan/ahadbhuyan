@@ -8,16 +8,19 @@ I build AI-agent workflows with Claude Code, and I use them to run my own freela
 
 #### 🧰 [astack](https://github.com/ahadbhuyan/astack): Claude Code skills for a one-person business
 
-The agent does the searching, scoring, drafting and checking. You press every button that matters: Send, Share, Buy.
+The agent does the searching, scoring, drafting and checking. You press every button that matters: Send and Share.
 
 | Skill | What it does |
 |---|---|
 | **find-leads** | Searches YouTube for creators worth pitching and scores them 0-100 with the evidence. 1,427 channels → 100 leads on the free API tier. |
 | **cold-email** | Honest outreach from your own Gmail: published contacts only, a legal footer, compose links, and follow-ups. The human presses Send. |
 | **drive-share** | Uploads deliveries to Google Drive through your own browser, then checks every link the way a stranger would see it. |
-| **buy** | A shopping agent that never pays: compares shops, flags fake ones, and adds only your pick to the cart. |
 
-69 offline tests · MIT · [the rules every skill follows](https://github.com/ahadbhuyan/astack/blob/main/ETHOS.md) · [what broke along the way](https://github.com/ahadbhuyan/astack/tree/main/docs)
+51 offline tests · MIT · [the rules every skill follows](https://github.com/ahadbhuyan/astack/blob/main/ETHOS.md) · [what broke along the way](https://github.com/ahadbhuyan/astack/tree/main/docs)
+
+#### 🛒 [shop-agent](https://github.com/ahadbhuyan/shop-agent): a shopping agent that never pays
+
+Searches Amazon and other shops, checks unknown shops for fake-shop signs, and puts only your pick in the cart. You press Buy. 18 offline tests · MIT
 
 ---
 
