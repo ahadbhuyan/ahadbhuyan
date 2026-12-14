@@ -6,6 +6,10 @@ I build AI-agent workflows with Claude Code, and I use them to run my own freela
 
 ---
 
+#### 🔢 [run-the-numbers](https://github.com/ahadbhuyan/run-the-numbers): the pipeline behind a live YouTube Shorts channel
+
+Makes science Shorts for [Run The Numbers Math](https://www.youtube.com/@runthenumbersmath) from topic to scheduled upload. Every number on screen is computed from a sourced assumption, every NASA clip has its licence logged, and nothing goes public without a human check. **50 Shorts and about 32,000 views since 27 Oct 2026.** 305 offline tests · MIT
+
 #### 🧰 [astack](https://github.com/ahadbhuyan/astack): Claude Code skills for a one-person business
 
 The agent does the searching, scoring, drafting and checking. You press every button that matters: Send and Share.
