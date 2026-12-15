@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="AI Automation Builder: Claude Code, n8n and AI agents, with a human in the loop" width="100%">
+
 ### Hi, I'm Ahad 👋
 
 I build AI-agent workflows with Claude Code, and I use them to run my own freelance work: finding clients, outreach, delivery, purchasing and admin. I don't have an engineering background. I learn by building, breaking things on real tasks, and writing down every fix.
